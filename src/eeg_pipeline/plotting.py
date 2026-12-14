@@ -30,7 +30,7 @@ def make_figures(out: Path, behaviour, dropout_summary, channel_qc, raw, windows
     sns.barplot(data=melted, x="level", y="value", hue="metric",
                 palette=["#4C78A8", "#72B7B2"], ax=axes[0])
     axes[0].set(ylim=(0, 1), xlabel="n-back level", ylabel="Score",
-                title="Performance under target imbalance")
+                title="Agreement with recorded target labels")
     axes[0].legend(frameon=False, fontsize=8)
     sns.barplot(data=behaviour, x="level", y="d_prime", color="#F58518", ax=axes[1])
     axes[1].axhline(0, ls="--", lw=1, color="0.35")
